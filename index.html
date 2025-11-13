@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presentación PikaFruit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9100, #ff1744);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: #fff;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 600px;
+      padding: 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Luckiest Guy', cursive;
+      font-size: 45px;
+      color: #fff200;
+      text-shadow: 3px 3px 5px #b71c1c;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-family: 'Bangers', cursive;
+      font-size: 26px;
+      color: #110d0d;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #fffbe6;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      width: 90px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(255,255,255,0.5);
+      margin-bottom: 8px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+      50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(255,255,255,0.7); }
+      100% { transform: scale(1); box-shadow: 0 0 20px rgba(255,255,255,0.4); }
+    }
+
+    button {
+      background: #b71c1c;
+      border: none;
+      color: white;
+      padding: 15px 40px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-family: 'Bangers', cursive;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #ff1744;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(255,255,255,0.6);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 14px;
+      color: #fffbe6;
+    }
+
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      animation: float 10s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-100vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Burbujas animadas decorativas -->
+  <div class="bubble" style="width:60px; height:60px; left:20%; animation-delay:0s;"></div>
+  <div class="bubble" style="width:80px; height:80px; left:70%; animation-delay:3s;"></div>
+  <div class="bubble" style="width:40px; height:40px; left:50%; animation-delay:5s;"></div>
+
+  <div class="container">
+    <img src="imgfondo.jpeg.jpeg" alt="Logo PikaFruit" class="logo">
+    <h1>Bienvenidos a Pika Fruit 🍓</h1>
+    <h2>¡Sabor, creatividad y programación!</h2>
+    <p>
+      Somos estudiantes de <strong>Ingeniería en Desarrollo y Gestión de Software</strong> 🎓.  
+      Decidimos combinar nuestras habilidades tecnológicas con nuestra pasión por los sabores  
+      para crear <strong>PikaFruit</strong>, una forma innovadora de promocionar nuestros productos  
+      usando programación web y diseño creativo.  
+    </p>
+    <p>
+      Este menú digital muestra cómo la tecnología puede impulsar las ventas, 
+      ¡añadiendo dulzura y diversión! 🍍🍇
+    </p>
+
+    <button onclick="window.location.href='inicio.html'">👉 Siguiente</button>
+  </div>
+
+</body>
+</html>
+

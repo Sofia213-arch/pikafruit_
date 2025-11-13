@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Súper PikaFruit</title>
+
+  <!-- Fuente y estilos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Archivos PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="menu-container">
+    <header>
+      <h1>MENÚ <span>Pika Fruit</span></h1>
+      <p class="sub">Sabores que alegran tu día 🍓</p>
+    </header>
+
+    <div class="contenido">
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="columna izquierda">
+        <h2>INCLUYE</h2>
+        <ul class="lista">
+          <li>🍎Manzana</li>
+          <li>🍇Uvas</li>
+        </ul>
+
+        <h2>ESPECIALIDAD</h2>
+        <div class="item">
+          <p>Charola Pika Fruit Especial Manzanas con Uvas</p>
+          <span>$35</span>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA -->
+      <div class="columna derecha">
+        <h2>AGREGA TUS TOPPINGS</h2>
+        <ul class="lista">
+          <li>🌶️ Chamoy</li>
+          <li>🍬 Gomitas</li>
+          <li>🍋 Miguelito</li>
+          <li>🧂 Tajín</li>
+        </ul>
+
+        <h2>Tenemos a la venta</h2>
+        <div class="item"><p>Manzanas solo con chamoy</p><span>$20</span></div>
+        <div class="item"><p>Charola Pika Fruit Especial</p><span>$35</span></div>
+        <div class="item"><p>Uvas con chamoy y gomitas</p><span>$30</span></div>
+
+        <div class="imagenes">
+          <div class="imagen">
+            <img src="manzana.jpeg" alt="Charolita PikaFruit" class="img-izquierda">
+          </div>
+          <div class="imagen">
+            <img src="uvas.jpeg" alt="Otra presentación PikaFruit" class="img-derecha">
+          </div>
+        </div>
+
+        <button onclick="pedir()">Pide tu charolita 🍓</button>
+
+        <div class="promo">
+          <p>“No necesitas amor… necesitas una charolita de PikaFruit 💛”</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENEDOR WHATSAPP ABAJO DE TODO -->
+  <div class="envio">
+    <h3>¡ORDENA AHORA!</h3>
+    <p>📍 Evento de la escuela</p>
+
+    <a href="https://wa.me/529902742307?text=%C2%A1Hola!%20Quiero%20pedir%20una%20charolita%20de%20PikaFruit%20%F0%9F%98%8B" 
+       class="whatsapp-btn" 
+       target="_blank">
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           viewBox="0 0 32 32" 
+           width="22" 
+           height="22" 
+           fill="white" 
+           style="vertical-align: middle; margin-right: 8px;">
+        <path d="M16 .4A15.6 15.6 0 0 0 .4 16c0 2.8.7 5.4 2 7.8L0 32l8.5-2.2A15.4 15.4 0 0 0 16 31.6 15.6 15.6 0 0 0 31.6 16 15.6 15.6 0 0 0 16 .4zm0 28.6c-2.3 0-4.5-.6-6.5-1.8l-.5-.3-5 .1 1.3-4.9-.3-.5A12.9 12.9 0 0 1 3 16a13 13 0 1 1 13 13zm7.4-9.8c-.4-.2-2.3-1.1-2.7-1.2-.4-.2-.7-.2-1 .2l-.8 1c-.3.3-.6.3-1 .1a10.6 10.6 0 0 1-3.2-2 10 10 0 0 1-2-3.2c-.2-.4 0-.7.2-1l.7-.8c.2-.3.2-.6.1-1l-1.2-2.7c-.3-.7-.7-.7-1-.7h-1c-.4 0-.8.4-1 1-.4 1-.6 2.3-.2 3.7.5 1.4 1.6 2.8 3.3 4.3 1.8 1.8 3.9 3 6.1 3.4 1.5.3 2.7.2 3.7-.2.4-.2.8-.6 1-.9.2-.4.2-.7 0-1.1-.1-.3-.9-.7-1.2-.8z"/>
+      </svg>
+      Pedir por WhatsApp
+    </a>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+  <script>
+    // Registrar Service Worker para funcionar sin internet
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('✅ Service Worker registrado'))
+        .catch(err => console.log('❌ Error al registrar SW:', err));
+    }
+
+    // Simulación del botón de pedido
+    function pedir() {
+      alert("🍓 ¡Tu pedido fue enviado con éxito! Gracias por elegir PikaFruit 💛");
+    }
+  </script>
+</body>
+</html>
+

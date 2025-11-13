@@ -1,0 +1,156 @@
+/* 🔸 ESTILOS GENERALES DEL BODY */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(180deg, #ff9800 0%, #ffb74d 100%);
+  color: white;
+  text-align: center;
+}
+
+/* 🔸 CONTENEDOR PRINCIPAL */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* 🔸 TÍTULO PRINCIPAL */
+header h1 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: 40px;
+  color: #fff;
+  text-shadow: 3px 3px 5px #b71c1c;
+}
+
+header span {
+  color: #fff200;
+  background: #b71c1c;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+/* 🔸 SUBTÍTULO */
+header .sub {
+  font-family: 'Bangers', cursive;
+  font-size: 23px;
+  margin-top: -10px;
+}
+
+/* Contenedor de columnas */
+.contenido {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Columna izquierda y derecha */
+.columna {
+  flex: 1;
+  min-width: 350px;
+}
+
+/* Títulos de secciones */
+h2 {
+  font-size: 22px;
+  color: #3a2e1f;
+  border-bottom: 3px solid #ff6f00;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Elementos del menú */
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 18px;
+}
+
+.item p {
+  margin: 0;
+}
+
+/* Caja de envío / promoción */
+.envio {
+  background: #ff6f00;
+  color: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.envio h3 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.envio p {
+  margin: 5px 0;
+}
+
+/* Caja de promoción final */
+.promo {
+  background: #e7b110;
+  border-left: 6px solid #ff6f00;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 25px;
+  font-style: italic;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+  color: #c93609;
+  border-top: 1px solid #070606;
+  padding-top: 10px;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 700px) {
+  .contenido {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.imagenes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* espacio entre imágenes */
+  margin-top: 20px;
+}
+
+.imagenes img {
+  width: 160px;       /* tamaño más pequeño */
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.imagenes img:hover {
+  transform: scale(1.05);
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  background-color: #ff4d79;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e13f6a;
+  transform: scale(1.05);
+}

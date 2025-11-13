@@ -1,0 +1,15 @@
+{
+  "name": "Súper PikaFruit",
+  "short_name": "PikaFruit",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ff9800",
+  "theme_color": "#ff9800",
+  "icons": [
+    {
+      "src": "img/pikafruit.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
